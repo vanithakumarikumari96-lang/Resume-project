@@ -1,0 +1,64 @@
+{
+  "basics": {
+    "name": "Sakthi Shree S",
+    "location": "Batlagundu, Dindigul",
+    "phone": "6383010283",
+    "email": "vanithakumarikumari96@gmail.com"
+  },
+  "objective": "I'm a passionate and curious Computer Science Engineering student with a strong interest in software development. I'm eager to explore real-world projects and apply what I've learned so far. I'm always open to learning new technologies and working on challenging tasks that help me grow in this field.",
+  "education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "degree": "Bachelor Degree – B.E. Computer Science and Engineering",
+      "date": "2024 – 2028",
+      "location": "Coimbatore"
+    },
+    {
+      "institution": "N.S.V.V Matriculation Higher Secondary School",
+      "degree": "HSC – State Board",
+      "date": "2023",
+      "location": "Pattiveeranpatti"
+    },
+    {
+      "institution": "Victory Matriculation School",
+      "degree": "SSLC – State Board",
+      "date": "2021",
+      "location": "Periyakulam"
+    }
+  ],
+  "projects": [
+    {
+      "title": "College Event Poster Design",
+      "stack": "Canva",
+      "status": "",
+      "date": "",
+      "points": [
+        "Created digital posters for college cultural and technical events using Canva, focusing on clear layout and visual appeal."
+      ]
+    },
+    {
+      "title": "Library Management System",
+      "stack": "Canva",
+      "status": "",
+      "date": "",
+      "points": [
+        "Python developed a software solution for data processing and user interface management."
+      ]
+    }
+  ],
+  "internship": [],
+  "skills": [
+    { "label": "Programming Languages", "value": "C++, Java, Python" },
+    { "label": "Soft Skills", "value": "Management skills, Team work, Problem solving, Communication skills" },
+    { "label": "Languages Known", "value": "Tamil, English, Hindi" }
+  ],
+  "certifications": [
+    "MERN Stack workshop",
+    "Introduction to AI – SkillBuild",
+    "Python for Beginners – Coursera"
+  ],
+  "activities": [
+    "Member of coding club",
+    "Hackathon"
+  ]
+}
